@@ -3,4 +3,7 @@
 1. Save and register the 200 products.
 1. Collect the necessary information, such as company history, information about the business and so on.
 1. Implementation of the zoom maginfier into the product detail module. At this point we will use the jqzoom plugin.
-
+1. Menu font-size bigger. Create 2 templates for menu.
+   1. For smartphones.
+   1. For Desktop Apps.
+ 
