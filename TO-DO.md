@@ -1,4 +1,6 @@
 1. Install Google Maps.
 1. Install Google Analytics (Perform this task after deploying the webapp).
-1. Save and register products.
+1. Save and register the 200 products.
+1. Collect the necessary information, such as company history, information about the business and so on.
+1. Implementation of the zoom maginfier into the product detail module. At this point we will use the jqzoom plugin.
 
