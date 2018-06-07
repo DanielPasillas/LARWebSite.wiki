@@ -4,7 +4,7 @@
    1. Images and Codes => At this point, we are going to use the code for identifying the images, that is, for each product, 
      we will use the main product code, and at the end of the Image name, we will add the consecutive value according with 
      the number of product images. (Because we could have more than one picture).
-1. The edition and registration of the products will be done manually. It will be sort of annoying but, there is not another 
+1. The edition and registration of the products will be done manually. It is going to be sort of annoying but, there is not another 
    way to do so.
 1. How to get the Description? Well, we have to support ourselves with the client, since
    
