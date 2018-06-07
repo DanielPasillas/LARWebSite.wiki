@@ -6,5 +6,5 @@
      the number of product images. (Because we could have more than one picture).
 1. The edition and registration of the products will be done manually. It is going to be sort of annoying but, there is not another 
    way to do so.
-1. How to get the Description? Well, we have to support ourselves with the client, since
-   
+1. How to get the Description? Well, we have to support ourselves with the client, since it is who knows about the product description, to that way we will be able to get all the requiered information. So far, so well.
+ 
