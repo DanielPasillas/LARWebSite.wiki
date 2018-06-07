@@ -8,3 +8,6 @@
    1. For smartphones.
    1. For Desktop Apps.
  
+
+
+NOTICE: Do not forget to include the "Developed by Asis Incorporated S.A. de C.V." OK.
