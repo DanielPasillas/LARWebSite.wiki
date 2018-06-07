@@ -1,5 +1,6 @@
 1. Install Google Maps.
    1. At this point, we will set up the bussiness address.
+1. Adding the custom error page.
 1. Install Google Analytics (Perform this task after deploying the webapp).
 1. Save and register the 200 products.
 1. Collect the necessary information, such as company history, information about the business and so on.
