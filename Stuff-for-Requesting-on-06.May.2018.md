@@ -5,5 +5,5 @@ NOTICE: We will have to save the picture from the category regardless we registe
    1. Cañas - > Picture.
    1. Carretes - > Picture.
    1. Lineas - > Picture.
-   1. Pesos y Anzuelos.
-   1. Accesorios.
+   1. Pesos y Anzuelos - > Picture.
+   1. Accesorios - > Picture.
