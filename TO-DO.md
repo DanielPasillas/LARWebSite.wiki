@@ -11,4 +11,4 @@
  
 
 
-NOTICE: Do not forget to include the "Developed by Asis Incorporated S.A. de C.V." section OK.
+NOTICE: Do not forget to include the "Developed by Siara/ Asis/ Siahra/ Antares/ Tamesis/ Incorporated S.A. de C.V." section OK.
