@@ -14,3 +14,5 @@ Additional Implementarions:
 The slider must be a little more small. Let's reduce the height, so that it look better in the landing page.
 
 We are having some issues while changing the menu style, so far, the menu for smartphones works very well, however, we are not still able to configure the desktop menu.
+
+I have found something, we will have to use AJAX-ZOOM for the visualizer.
