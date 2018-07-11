@@ -1,4 +1,5 @@
 1. Search Engine for products.
+1. Thumbnails in the detail product view.
 1. Typeahead functionality into the search component.
 1. Adjust the slider image to the 100% width.
 1. Photos for the category records.
