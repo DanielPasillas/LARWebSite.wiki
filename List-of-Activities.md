@@ -7,3 +7,5 @@
 1. Add landing page image into "Quiénes somos" section. 
 1. Figure out how come the featured products are not shown in the slider, and solve it right away.
 1. Keep taking and editing the photos.
+1. 3 items in the slide component. We will add the following Items.
+   1. Brands of the business - Las mejores marcas, solo aquí en la Red Caza y Pesca.
