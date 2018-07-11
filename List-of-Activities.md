@@ -1,6 +1,5 @@
 1. Search Engine for products.
 1. Typeahead functionality into the search component.
-1. Fix up the overlay for the mega menu.
 1. Adjust the slider image to the 100% width.
 1. Photos for the category records.
 1. Finish the "Quiénes somos" section.
