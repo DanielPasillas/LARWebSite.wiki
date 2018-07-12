@@ -1,6 +1,7 @@
 1. Search Engine for products.
 1. Thumbnails in the detail product view.
 1. Typeahead functionality into the search component.
+1. Modify the prices product information. At this point we will change the font size and the accomodation of the paragraphs.
 1. Adjust the slider image to the 100% width.
 1. Photos for the category records.
 1. Finish the "Quiénes somos" section.
