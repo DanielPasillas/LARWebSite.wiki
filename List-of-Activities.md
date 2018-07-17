@@ -6,7 +6,8 @@
 1. Photos for the category records.
 1. Finish the "Quiénes somos" section.
 1. Function for sending email into the contact section (At this point we will use a temporal email address for saving the records).
-1. Add landing page image into "Quiénes somos" section. 
+1. _** Add landing page image into "Quiénes somos" section.
+1. Remove images and just put a background. **_
 1. Figure out how come the featured products are not shown in the slider, and solve it right away.
 1. Keep taking and editing the photos.
 1. 3 items in the slide component. We will add the following Items.
